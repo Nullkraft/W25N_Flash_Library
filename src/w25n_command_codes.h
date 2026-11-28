@@ -14,3 +14,6 @@ const static uint8_t statusRegisterAddress = RegAddrStatus;
 
 const static uint8_t CmdReadRegisters = 0x05;
 const static uint8_t readRegisters = CmdReadRegisters;
+
+const static uint8_t CmdPageDataRead = 0x13;
+const static uint8_t StatusBusyMask = 0x01U;   // SR-3 S0 BUSY
